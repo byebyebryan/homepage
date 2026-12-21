@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>老程的电子表 · Raster 90</title>
+  <meta name="description" content="给小时候想象的电子表画一张表盘。换个天气，看看 Raster 90 的雨点是怎么落下来的。">
+  <link rel="canonical" href="https://byebyebryan.com/watch/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="爱折腾的老程 · ByeByeBryan">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="老程的电子表 · Raster 90">
+  <meta property="og:description" content="给小时候想象的电子表画一张表盘。换个天气，看看 Raster 90 的雨点是怎么落下来的。">
+  <meta property="og:url" content="https://byebyebryan.com/watch/">
+  <meta property="og:image" content="https://byebyebryan.com/assets/dial.png">
+  <meta property="og:image:width" content="466">
+  <meta property="og:image:height" content="466">
+  <meta property="og:image:alt" content="老程的电子表，Raster 90 像素表盘。">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="dial.js"></script>
+</head>
+<body class="watch-page">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="mast wrap">
+    <a class="return" href="../"><span aria-hidden="true">←</span> 爱折腾的老程</a>
+    <img class="boat" src="../assets/boat-1.svg" alt="" width="167" height="36">
+    <a class="engineer" lang="en" href="https://dev.byebyebryan.com/"><span>ByeByeBryan</span><span>Engineering portfolio <span class="arrow" aria-hidden="true">↗</span></span></a>
+  </header>
+
+  <main class="wrap" id="main">
+    <article class="watch-intro">
+      <div class="watch-intro-text">
+        <p class="product" lang="en">Raster 90</p>
+        <h1>老程的电子表</h1>
+        <p class="summary">小时候要是有块电子表，抬手一看，表里也在下雨，<span class="phrase">那得多好玩。</span></p>
+        <p class="summary">我给智能手表画了张这样的表盘。横竖各 150 个小格子，拼出数字、脚印、电池，还给天气留了一小块地方。</p>
+      </div>
+      <figure class="watch-render">
+        <div class="watch-body">
+          <img id="still" src="../assets/dial.png" width="466" height="466" alt="表盘示例，十点零八分，晴间多云。">
+          <canvas id="dial" width="466" height="466" hidden role="img" aria-label="电子表的像素表盘" aria-describedby="dial-caption"></canvas>
+        </div>
+        <figcaption id="dial-caption">表盘预览，使用示例数据。</figcaption>
+      </figure>
+      <div class="demo" hidden>
+        <fieldset>
+          <legend>换个天气</legend>
+          <div class="weather">
+            <input type="radio" name="weather" id="partly" value="14" checked><label for="partly">晴间多云</label>
+            <input type="radio" name="weather" id="rain" value="6"><label for="rain">下雨</label>
+            <input type="radio" name="weather" id="snow" value="7"><label for="snow">下雪</label>
+            <input type="radio" name="weather" id="thunder" value="9"><label for="thunder">雷雨</label>
+          </div>
+        </fieldset>
+        <div class="up-close">
+          <canvas id="icon" width="96" height="96" aria-hidden="true"></canvas>
+          <div><p id="detail" aria-live="polite">一朵云，遮住了半个太阳。</p>
+            <button class="play" type="button" id="replay">动一下 <span aria-hidden="true">▶</span></button>
+          </div>
+        </div>
+        <label for="local" class="use-time"><input type="checkbox" id="local">用我这里的日期和时间</label>
+      </div>
+      <p class="fallback" id="fallback">想看看雨是怎么下的？<a href="https://dev.byebyebryan.com/raster90/#motion">看看天气图标（英文）<span class="arrow" aria-hidden="true">↗</span></a></p>
+    </article>
+    <section class="more" aria-labelledby="more-title">
+      <h2 id="more-title">戴在手上</h2>
+      <div>
+        <p>这张表盘叫 <span lang="en" class="phrase">Raster 90</span>，有两个版本，分别给 <span lang="en" class="phrase">Wear OS 5</span> 和第一代 <span lang="en" class="phrase">Amazfit Balance</span>。</p>
+        <div class="options"><a class="action" href="https://github.com/byebyebryan/raster90/releases">Balance 版下载页<span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="quiet" href="https://dev.byebyebryan.com/raster90/#examples">看设备截图<span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap end"><a href="../"><span aria-hidden="true">←</span> 回到首页</a><a href="https://dev.byebyebryan.com/raster90/" lang="en">Raster 90 · Design &amp; artwork <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>

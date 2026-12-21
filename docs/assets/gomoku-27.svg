@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#fc6"/>
+  <path d="M8 8H232 M8 8V232 M8 24H232 M24 8V232 M8 40H232 M40 8V232 M8 56H232 M56 8V232 M8 72H232 M72 8V232 M8 88H232 M88 8V232 M8 104H232 M104 8V232 M8 120H232 M120 8V232 M8 136H232 M136 8V232 M8 152H232 M152 8V232 M8 168H232 M168 8V232 M8 184H232 M184 8V232 M8 200H232 M200 8V232 M8 216H232 M216 8V232 M8 232H232 M232 8V232" fill="none" stroke="#000" stroke-opacity=".67" stroke-width=".9" vector-effect="non-scaling-stroke"/>
+  <rect x="113" y="113" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="97" y="129" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="97" y="97" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="113" y="145" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="81" y="81" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="129" y="129" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="65" y="65" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="49" y="49" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="81" y="65" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="145" y="113" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="161" y="97" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="113" y="129" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="81" y="129" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="81" y="113" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="65" y="97" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="145" y="177" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="129" y="161" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="145" y="129" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="161" y="129" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="145" y="145" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="145" y="161" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="97" y="145" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="161" y="145" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="145" y="97" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="145" y="81" width="14" height="14" rx="2" fill="#404040"/>
+  <rect x="129" y="113" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="161" y="81" width="14" height="14" rx="2" fill="#404040"/>
+</svg>
