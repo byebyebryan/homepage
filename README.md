@@ -19,3 +19,17 @@ Open [the homepage](http://127.0.0.1:8000/) and [the watch](http://127.0.0.1:800
 GitHub Pages serves `docs/` on `main`. The site has no build step. Keep the game diagram and both replay links on the same move. The fonts include subsets of the Chinese characters used here, so check new text in a browser without system CJK fonts. The watch artwork is published in the [Raster 90 visual guide](https://dev.byebyebryan.com/raster90/).
 
 See the [asset credits and licenses](docs/assets/NOTICE.txt). 《榆浦》 and its artwork are © 2026 程宇. All rights reserved.
+
+## Homepage link preview
+
+`docs/assets/share.jpg` is the novel jacket shown on the page. Social previews
+use the separate 1200 × 630 `home-card.png`. Its [source](scripts/home-card.html)
+uses the homepage fonts and artwork and stays outside the published directory.
+To refresh the PNG from the repository root with Playwright and Chromium installed:
+
+```sh
+playwright screenshot --browser=chromium --viewport-size=1200,630 \
+  "file://$PWD/scripts/home-card.html" docs/assets/home-card.png
+```
+
+Check the lettering, board and dial before committing the generated image.

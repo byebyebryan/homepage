@@ -1,5 +1,8 @@
 爱折腾的老程 · ByeByeBryan
 
+The homepage link preview (home-card.png) uses the boat drawing, Gomoku2D
+diagram, Raster 90 dial, Home Book SC and Space Grotesk credited below.
+
 《榆浦》
 The cover (share.jpg), boat drawing (boat-1.svg) and novel introduction
 come from https://yupu.byebyebryan.com/
