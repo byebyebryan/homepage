@@ -22,7 +22,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://byebyebryan.com/assets/home-card.png">
   <meta name="twitter:image:alt" content="爱折腾的老程 · ByeByeBryan。小说《榆浦》、五子棋棋局和老程的电子表。">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=705d3be0d1">
+  <script defer src="previews.js?v=bf3317afde"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -47,9 +48,14 @@
     </article>
 
     <section class="pair" aria-label="老程的两件小玩意儿">
-      <article class="pastime" aria-labelledby="game-name">
+      <article class="pastime" data-preview="board" aria-labelledby="game-name">
         <a class="piece board" href="https://gomoku2d.byebyebryan.com/replay/shared/#g2r1=eyJ2IjoxLCJyIjoiZnJlZXN0eWxlIiwibSI6ImNINWdqbENBUURCQmNtUl9mVzVlcnA2QmdwQ2ZqWkZqVkhGVm13IiwiYiI6eyJrIjoiYiIsIm4iOiJFYXN5IEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6ImVhc3kiLCJ2ZXJzaW9uIjoxfX0sInciOnsiayI6ImIiLCJuIjoiTm9ybWFsIEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6Im5vcm1hbCIsInZlcnNpb24iOjF9fSwiYXQiOjI3fQ" aria-label="打开图中这盘棋，从第 27 手接着下">
-          <img src="assets/gomoku-27.svg" width="240" height="240" alt="五子棋例局的第 27 手，轮到白棋。">
+          <svg viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="五子棋例局的第 27 手，轮到白棋。">
+            <use href="assets/gomoku-27.svg?v=68917db6f5#position24"></use>
+            <use href="assets/gomoku-27.svg?v=68917db6f5#move25"></use>
+            <use href="assets/gomoku-27.svg?v=68917db6f5#move26"></use>
+            <use href="assets/gomoku-27.svg?v=68917db6f5#move27"></use>
+          </svg>
         </a>
         <div>
           <p class="product"><span lang="en">Gomoku2D</span> · 网页游戏</p>
@@ -61,7 +67,7 @@
           </div>
         </div>
       </article>
-      <article class="pastime" aria-labelledby="watch-name">
+      <article class="pastime" data-preview="watch" aria-labelledby="watch-name">
         <a class="piece face" href="watch/" aria-label="试试老程的电子表">
           <img src="assets/dial.png" width="466" height="466" alt="Raster 90 像素表盘，十点零八分，太阳从云后探出来。">
         </a>
@@ -81,7 +87,7 @@
         <p>I build games, simulate flight and fluids, and tinker with my Linux desktop.</p>
         <a class="action" href="https://dev.byebyebryan.com/">Explore my projects <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
-      <a class="ocean" href="https://dev.byebyebryan.com/cubey/demos/ocean/">
+      <a class="ocean" data-preview="ocean" href="https://dev.byebyebryan.com/cubey/demos/ocean/">
         <img src="assets/ocean.jpg" alt="Sunset reflected in the waves." width="1280" height="720" loading="lazy">
         <span>Cubey <span class="dash" aria-hidden="true"></span> Ocean simulation <span class="arrow" aria-hidden="true">↗</span></span>
       </a>

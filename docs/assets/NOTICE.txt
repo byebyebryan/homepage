@@ -12,19 +12,26 @@ https://github.com/byebyebryan/yupu/blob/e838dd62d74ad6612b149fd6e78db7b2e842f3a
 Gomoku2D
 gomoku-27.svg is a diagram of the published v0.8.0 example “Find White’s
 winning move” at move 27. Its stones come from the same shared game link.
+The homepage reveals moves 25–27 in order and stops before White's reply.
 https://github.com/byebyebryan/gomoku2d/tree/79ac94d4a00e5a8a05ca84db7c5653f06c018300
 See licenses/gomoku2d-MIT.txt.
 
 Raster 90
-dial.png is the 466 px reference render. The browser demonstration uses the
-published artwork.json for the original digit shapes, icons and weather frames.
+dial.png is the 466 px reference render. raster90-preview.gif is the
+unmodified 466 px animation generated from the original artwork, also used
+in the engineering portfolio. It is a preview, not device footage.
+Source: icons/raster90/preview/icon-family-native-face-466.gif
+The interactive watch demonstration uses the published artwork.json for
+the original digit shapes, icons and weather frames.
 https://dev.byebyebryan.com/raster90/
 https://github.com/byebyebryan/raster90/tree/c4075cb1747cb8ed1b4e936c3f2ccd978c26bc10
 Original artwork and generated art exports are CC0 1.0. The project code and
 documentation are MIT. See licenses/CC0-1.0.txt and licenses/raster90-MIT.txt.
 
 Cubey
-ocean.jpg is a still of the ocean rendered by Cubey.
+ocean.jpg is a still of the ocean rendered by Cubey. ocean-sunset.mp4 is
+the last three seconds of the Open water film, resized to 640 × 360 at 24 fps.
+https://dev.byebyebryan.com/cubey/media/ocean-surface-film-capture-20261119.mp4
 https://github.com/byebyebryan/cubey
 See licenses/cubey-MIT.txt.
 
