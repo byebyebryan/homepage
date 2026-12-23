@@ -66,3 +66,13 @@ playwright screenshot --browser=chromium --viewport-size=1200,630 \
 ```
 
 Check the lettering, board and dial before committing the generated image.
+
+## 访问统计
+
+正式站只统计首页和试表页的打开次数、指定链接的点击次数，以及每次打开试表页后是否手动换过天气或重播。悬停、自动播放和本地时间开关都不计。点击下载入口不代表安装成功。
+
+[统计脚本](docs/counts.js)只发送预设代号。统计请求不附带 Cookie、来源页、网址、棋谱、天气选项或用户标识。浏览器启用 GPC 或 DNT 时不发送，嵌入页和本地预览也不发送。网络服务处理请求时会接触连接地址。收件服务只将固定事件转给自托管的 Plausible。
+
+The public pages send fixed counters for opens, selected link clicks and the
+first manual watch preview. They respect GPC and DNT. The self-hosted
+statistics service receives no reader ID, referral, replay or local time.

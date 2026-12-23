@@ -17,9 +17,14 @@
   <meta property="og:image" content="https://byebyebryan.com/assets/dial.png">
   <meta property="og:image:width" content="466">
   <meta property="og:image:height" content="466">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:image" content="https://byebyebryan.com/assets/dial.png">
+  <meta name="twitter:image:alt" content="老程的电子表，Raster 90 像素表盘。">
   <meta property="og:image:alt" content="老程的电子表，Raster 90 像素表盘。">
   <link rel="stylesheet" href="../style.css">
   <script defer src="dial.js"></script>
+  <script defer src="../counts.js?v=05a6b71681"></script>
 </head>
 <body class="watch-page">
   <a class="skip" href="#main">跳到正文</a>
@@ -62,18 +67,18 @@
         </div>
         <label for="local" class="use-time"><input type="checkbox" id="local">用我这里的日期和时间</label>
       </div>
-      <p class="fallback" id="fallback">想看看雨是怎么下的？<a href="https://dev.byebyebryan.com/raster90/#motion">看看天气图标（英文）<span class="arrow" aria-hidden="true">↗</span></a></p>
+      <p class="fallback" id="fallback">想看看雨是怎么下的？<a data-count="watch-art" href="https://dev.byebyebryan.com/raster90/#motion">看看天气图标（英文）<span class="arrow" aria-hidden="true">↗</span></a></p>
     </article>
     <section class="more" aria-labelledby="more-title">
       <h2 id="more-title">戴在手上</h2>
       <div>
         <p>这张表盘叫 <span lang="en" class="phrase">Raster 90</span>，有两个版本，分别给 <span lang="en" class="phrase">Wear OS 5</span> 和第一代 <span lang="en" class="phrase">Amazfit Balance</span>。</p>
-        <div class="options"><a class="action" href="https://github.com/byebyebryan/raster90/releases">Balance 版下载页<span class="arrow" aria-hidden="true">↗</span></a>
-          <a class="quiet" href="https://dev.byebyebryan.com/raster90/#examples">看设备截图<span class="arrow" aria-hidden="true">↗</span></a>
+        <div class="options"><a class="action" data-count="watch-install" href="https://github.com/byebyebryan/raster90/releases">Balance 版下载页<span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="quiet" data-count="watch-art" href="https://dev.byebyebryan.com/raster90/#examples">看设备截图<span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
-  <footer class="wrap end"><a href="../"><span aria-hidden="true">←</span> 回到首页</a><a href="https://dev.byebyebryan.com/raster90/" lang="en">Raster 90 · Design &amp; artwork <span aria-hidden="true">↗</span></a></footer>
+  <footer class="wrap end"><a href="../"><span aria-hidden="true">←</span> 回到首页</a><a data-count="watch-art" href="https://dev.byebyebryan.com/raster90/" lang="en">Raster 90 · Design &amp; artwork <span aria-hidden="true">↗</span></a></footer>
 </body>
 </html>

@@ -22,34 +22,135 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://byebyebryan.com/assets/home-card.png">
   <meta name="twitter:image:alt" content="爱折腾的老程 · ByeByeBryan。小说《榆浦》、五子棋棋局和老程的电子表。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://byebyebryan.com/#website",
+        "name": "爱折腾的老程",
+        "alternateName": "ByeByeBryan",
+        "url": "https://byebyebryan.com/",
+        "inLanguage": [
+          "zh-Hans",
+          "en"
+        ],
+        "creator": {
+          "@id": "https://byebyebryan.com/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://byebyebryan.com/#person",
+        "name": "程宇",
+        "alternateName": [
+          "爱折腾的老程",
+          "ByeByeBryan"
+        ],
+        "url": "https://byebyebryan.com/",
+        "sameAs": [
+          "https://dev.byebyebryan.com/",
+          "https://github.com/byebyebryan"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "url": "https://byebyebryan.com/",
+        "name": "爱折腾的老程 · ByeByeBryan",
+        "mainEntity": {
+          "@id": "https://byebyebryan.com/#person"
+        },
+        "isPartOf": {
+          "@id": "https://byebyebryan.com/#website"
+        },
+        "mentions": [
+          {
+            "@id": "https://yupu.byebyebryan.com/#book"
+          },
+          {
+            "@id": "https://gomoku2d.byebyebryan.com/#game"
+          },
+          {
+            "@id": "https://byebyebryan.com/watch/#raster90"
+          },
+          {
+            "@id": "https://dev.byebyebryan.com/cubey/#cubey"
+          }
+        ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://yupu.byebyebryan.com/#book",
+        "name": "榆浦",
+        "inLanguage": "zh-Hans",
+        "url": "https://yupu.byebyebryan.com/",
+        "author": {
+          "@id": "https://byebyebryan.com/#person"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://gomoku2d.byebyebryan.com/#game",
+        "name": "Gomoku2D",
+        "alternateName": "老程的五子棋",
+        "url": "https://gomoku2d.byebyebryan.com/",
+        "creator": {
+          "@id": "https://byebyebryan.com/#person"
+        }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://byebyebryan.com/watch/#raster90",
+        "name": "Raster 90",
+        "alternateName": "老程的电子表",
+        "url": "https://byebyebryan.com/watch/",
+        "creator": {
+          "@id": "https://byebyebryan.com/#person"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://dev.byebyebryan.com/cubey/#cubey",
+        "name": "Cubey",
+        "url": "https://dev.byebyebryan.com/cubey/",
+        "codeRepository": "https://github.com/byebyebryan/cubey",
+        "creator": {
+          "@id": "https://byebyebryan.com/#person"
+        }
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="style.css?v=705d3be0d1">
   <script defer src="previews.js?v=bf3317afde"></script>
+  <script defer src="counts.js?v=05a6b71681"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
   <header class="mast wrap">
     <h1>爱折腾的老程</h1>
     <img class="boat" src="assets/boat-1.svg" alt="" width="167" height="36">
-    <a class="engineer" href="https://dev.byebyebryan.com/" lang="en">
+    <a class="engineer" data-count="to-dev" href="https://dev.byebyebryan.com/" lang="en">
       <span>ByeByeBryan</span><span>Engineering portfolio <span class="arrow" aria-hidden="true">↗</span></span>
     </a>
   </header>
   <main id="main" class="wrap">
     <article class="feature" aria-labelledby="novel-title">
-      <a class="jacket" href="https://yupu.byebyebryan.com/" aria-label="读程宇的小说《榆浦》">
+      <a class="jacket" data-count="to-yupu" href="https://yupu.byebyebryan.com/" aria-label="读程宇的小说《榆浦》">
         <img src="assets/share.jpg" width="1200" height="630" alt="暮色中的教学楼亮起几扇窗。《榆浦》，程宇著。" fetchpriority="high">
       </a>
       <div class="book-copy">
         <p class="credit">小说<span class="dash" aria-hidden="true"></span>三章九篇</p>
         <h2 id="novel-title">你还没走啊？</h2>
         <p class="summary">上小学时，老程盘算的是奶奶给他买包子的<span class="phrase">五毛钱。</span>上了高中，他和伙伴们盘算的是放学到晚自习之间的<span class="phrase">一个钟头。</span></p>
-        <a class="action" href="https://yupu.byebyebryan.com/">读《榆浦》<span aria-hidden="true" class="arrow">↗</span></a>
+        <a class="action" data-count="to-yupu" href="https://yupu.byebyebryan.com/">读《榆浦》<span aria-hidden="true" class="arrow">↗</span></a>
       </div>
     </article>
 
     <section class="pair" aria-label="老程的两件小玩意儿">
       <article class="pastime" data-preview="board" aria-labelledby="game-name">
-        <a class="piece board" href="https://gomoku2d.byebyebryan.com/replay/shared/#g2r1=eyJ2IjoxLCJyIjoiZnJlZXN0eWxlIiwibSI6ImNINWdqbENBUURCQmNtUl9mVzVlcnA2QmdwQ2ZqWkZqVkhGVm13IiwiYiI6eyJrIjoiYiIsIm4iOiJFYXN5IEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6ImVhc3kiLCJ2ZXJzaW9uIjoxfX0sInciOnsiayI6ImIiLCJuIjoiTm9ybWFsIEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6Im5vcm1hbCIsInZlcnNpb24iOjF9fSwiYXQiOjI3fQ" aria-label="打开图中这盘棋，从第 27 手接着下">
+        <a class="piece board" data-count="to-board" href="https://gomoku2d.byebyebryan.com/replay/shared/#g2r1=eyJ2IjoxLCJyIjoiZnJlZXN0eWxlIiwibSI6ImNINWdqbENBUURCQmNtUl9mVzVlcnA2QmdwQ2ZqWkZqVkhGVm13IiwiYiI6eyJrIjoiYiIsIm4iOiJFYXN5IEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6ImVhc3kiLCJ2ZXJzaW9uIjoxfX0sInciOnsiayI6ImIiLCJuIjoiTm9ybWFsIEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6Im5vcm1hbCIsInZlcnNpb24iOjF9fSwiYXQiOjI3fQ" aria-label="打开图中这盘棋，从第 27 手接着下">
           <svg viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="五子棋例局的第 27 手，轮到白棋。">
             <use href="assets/gomoku-27.svg?v=68917db6f5#position24"></use>
             <use href="assets/gomoku-27.svg?v=68917db6f5#move25"></use>
@@ -62,20 +163,20 @@
           <h2 id="game-name">老程的五子棋</h2>
           <p class="teaser">轮到白棋了。再下一子就能赢，<span class="phrase">你会下在哪儿？</span></p>
           <div class="options">
-            <a class="action" href="https://gomoku2d.byebyebryan.com/replay/shared/#g2r1=eyJ2IjoxLCJyIjoiZnJlZXN0eWxlIiwibSI6ImNINWdqbENBUURCQmNtUl9mVzVlcnA2QmdwQ2ZqWkZqVkhGVm13IiwiYiI6eyJrIjoiYiIsIm4iOiJFYXN5IEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6ImVhc3kiLCJ2ZXJzaW9uIjoxfX0sInciOnsiayI6ImIiLCJuIjoiTm9ybWFsIEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6Im5vcm1hbCIsInZlcnNpb24iOjF9fSwiYXQiOjI3fQ">接着下<span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="quiet" href="https://gomoku2d.byebyebryan.com/">另开一局<span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="action" data-count="to-board" href="https://gomoku2d.byebyebryan.com/replay/shared/#g2r1=eyJ2IjoxLCJyIjoiZnJlZXN0eWxlIiwibSI6ImNINWdqbENBUURCQmNtUl9mVzVlcnA2QmdwQ2ZqWkZqVkhGVm13IiwiYiI6eyJrIjoiYiIsIm4iOiJFYXN5IEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6ImVhc3kiLCJ2ZXJzaW9uIjoxfX0sInciOnsiayI6ImIiLCJuIjoiTm9ybWFsIEJvdCIsImUiOiJzZWFyY2hfYm90IiwidiI6MSwiY3YiOjEsImMiOnsibW9kZSI6InByZXNldCIsInByZXNldCI6Im5vcm1hbCIsInZlcnNpb24iOjF9fSwiYXQiOjI3fQ">接着下<span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="quiet" data-count="to-game" href="https://gomoku2d.byebyebryan.com/">另开一局<span class="arrow" aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
       <article class="pastime" data-preview="watch" aria-labelledby="watch-name">
-        <a class="piece face" href="watch/" aria-label="试试老程的电子表">
+        <a class="piece face" data-count="to-watch" href="watch/" aria-label="试试老程的电子表">
           <img src="assets/dial.png" width="466" height="466" alt="Raster 90 像素表盘，十点零八分，太阳从云后探出来。">
         </a>
         <div>
           <p class="product"><span lang="en">Raster 90</span> · 像素表盘</p>
           <h2 id="watch-name">老程的电子表</h2>
           <p class="teaser">要是小时候的电子表也能报天气，<span class="phrase">雨点会动吗？</span></p>
-          <div class="options"><a class="action" href="watch/">试试这块表<span class="arrow" aria-hidden="true">→</span></a></div>
+          <div class="options"><a class="action" data-count="to-watch" href="watch/">试试这块表<span class="arrow" aria-hidden="true">→</span></a></div>
         </div>
       </article>
     </section>
@@ -85,14 +186,14 @@
         <p class="credit">Software engineer</p>
         <h2 id="dev-title">ByeByeBryan</h2>
         <p>I build games, simulate flight and fluids, and tinker with my Linux desktop.</p>
-        <a class="action" href="https://dev.byebyebryan.com/">Explore my projects <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="action" data-count="to-dev" href="https://dev.byebyebryan.com/">Explore my projects <span class="arrow" aria-hidden="true">↗</span></a>
       </div>
-      <a class="ocean" data-preview="ocean" href="https://dev.byebyebryan.com/cubey/demos/ocean/">
+      <a class="ocean" data-preview="ocean" data-count="to-ocean" href="https://dev.byebyebryan.com/cubey/demos/ocean/">
         <img src="assets/ocean.jpg" alt="Sunset reflected in the waves." width="1280" height="720" loading="lazy">
         <span>Cubey <span class="dash" aria-hidden="true"></span> Ocean simulation <span class="arrow" aria-hidden="true">↗</span></span>
       </a>
     </section>
   </main>
-  <footer class="wrap end"><a href="#top">回到页首 <span aria-hidden="true">↑</span></a><a href="https://github.com/byebyebryan" lang="en">GitHub <span class="arrow" aria-hidden="true">↗</span></a></footer>
+  <footer class="wrap end"><a href="#top">回到页首 <span aria-hidden="true">↑</span></a><a data-count="to-github" href="https://github.com/byebyebryan" lang="en">GitHub <span class="arrow" aria-hidden="true">↗</span></a></footer>
 </body>
 </html>
