@@ -28,7 +28,9 @@ opens the link directly. Reduced motion and disabled JavaScript keep the
 stills. The preview GIF and video load only on demand.
 
 With the preview server running, Playwright available to Node and its
-Chromium browser installed, run `node scripts/check-previews.cjs`. No
+Chromium browser installed, run `node scripts/check-previews.cjs`.
+Check the counter and referrer policies with `node scripts/check-counts.cjs`.
+This second check intercepts all requests and needs no preview server. No
 browser dependencies are shipped with the site.
 
 Keep the board SVG usable as a standalone image for the social card.
@@ -73,6 +75,10 @@ Check the lettering, board and dial before committing the generated image.
 
 [统计脚本](docs/counts.js)只发送预设代号。统计请求不附带 Cookie、来源页、网址、棋谱、天气选项或用户标识。浏览器启用 GPC 或 DNT 时不发送，嵌入页和本地预览也不发送。网络服务处理请求时会接触连接地址。收件服务只将固定事件转给自托管的 Plausible。
 
+统计开启时，首页的封面和「读《榆浦》」链接只让书站看到主站来源 `https://byebyebryan.com/`，方便区分主站来访和直接打开。不会带上路径、查询参数或锚点。其余链接保持不传来源。
+
 The public pages send fixed counters for opens, selected link clicks and the
 first manual watch preview. They respect GPC and DNT. The self-hosted
 statistics service receives no reader ID, referral, replay or local time.
+With counting enabled, the two book links share only the homepage origin
+with the book site. All other links keep the no-referrer policy.

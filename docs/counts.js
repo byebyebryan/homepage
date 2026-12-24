@@ -19,6 +19,13 @@
   }
 
   function start() {
+    // The book can distinguish this site from a direct visit. Never forward a
+    // path, query or fragment, or override the default for any other link.
+    if (!watch) {
+      for (const link of document.querySelectorAll('a[data-count="to-yupu"]')) {
+        if (link.href === 'https://yupu.byebyebryan.com/') link.referrerPolicy = 'strict-origin';
+      }
+    }
     count(watch ? 'watch' : 'root');
     document.addEventListener('click', event => {
       if (!event.isTrusted || event.defaultPrevented || event.button !== 0) return;
