@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<title>程字印</title>
+<path fill="#9c3722" d="M4 1h24q3 0 3 3v24q0 3-3 3H4q-3 0-3-3V4q0-3 3-3Z"/>
+<g fill="none" stroke="#fff0d0" stroke-width="2.3" stroke-linecap="square" stroke-linejoin="round">
+ <path d="m5 7 8-2M5 12h8M9.5 6v20m0-13L5 21m5-7 3.5 5"/>
+ <path d="M17 5.7h9v6.1h-9Zm-.5 10.6h10M21.5 17v8M17 21h9m-11 5h13"/>
+</g>
+</svg>
